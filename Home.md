@@ -1,2 +1,2 @@
-Welcome to the journal-entries-KellyYao-NB wiki!
-# [Python](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/wiki/Python)
+# Welcome to the journal-entries-KellyYao-NB wiki!
+## [Python](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/wiki/Python)

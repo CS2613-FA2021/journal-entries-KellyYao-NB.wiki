@@ -1,14 +1,14 @@
-# Syntax and semantics
+## Syntax and semantics
 You need to learn how to code in the language to use it.
 The basics are useful, but are there some handy aspects that are unique to the language? Or are
 there some aspects that can be too easily abused?
 
-# Data Structures and Libraries
+## Data Structures and Libraries
 The more you know about the different builtin
 data types, and structures, and the standard and specialized libraries available in the language,
 the more you can do with it.
 
-# Supported Paradigms
+## Supported Paradigms
 This is where you can really start to understand how you are supposed
 to use the language. How have the basic building blocks been abstracted? Does the language
 support object-oriented, functional, logical and/or procedural programming? Can you be
@@ -16,8 +16,10 @@ declarative, or imperative? Does it pass by value or by pointer/reference? Can y
 typing or just static typing, does it even have types? Does the language support polymorphism or
 inheritance or some similar concepts, what about multiple inheritance?
 
-# Under the Hood
+## Under the Hood
 Do you use the language to script or program? How is it interpreted, compiled,
 built into executables etc. How does the language manage memory? Do you have direct access
 to memory through the language? How good is the language at interfacing with other languages,
 or programs written in other languages, or hardware?
+
+## See Reference

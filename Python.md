@@ -22,4 +22,4 @@ built into executables etc. How does the language manage memory? Do you have dir
 to memory through the language? How good is the language at interfacing with other languages,
 or programs written in other languages, or hardware?
 
-## See Reference
+## [See references](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/wiki/Python-References)

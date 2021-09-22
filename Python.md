@@ -11,6 +11,21 @@ y = "Hello, CS2613!"`
 * Comments start with a #, and Python will render the rest of the line as a comment
 `#This is a comment.`
 
+* Casting
+`x = str(1)    # x will be '1'
+y = int(1)    # y will be 1
+z = float(1)  # z will be 1.0`
+
+* String variables can be declared either by using single or double quotes
+`x = "Kelly"
+# is the same as
+x = 'Kelly'`
+
+* Variable names are case-sensitive.
+`a = 1
+A = "Kelly"
+#A will not overwrite a`
+
 ## Data Structures and Libraries
 The more you know about the different builtin
 data types, and structures, and the standard and specialized libraries available in the language,

@@ -32,6 +32,7 @@ ___data types, and structures, and the standard and specialized libraries availa
 ___the more you can do with it.___
 
 * **Built-in Data Types** 
+
 Text Type:	str
 
 Numeric Types:	int, float, complex

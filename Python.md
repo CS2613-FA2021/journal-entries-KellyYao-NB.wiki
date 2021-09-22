@@ -31,14 +31,14 @@ ___The more you know about the different builtin___
 ___data types, and structures, and the standard and specialized libraries available in the language,___
 ___the more you can do with it.___
 
-* Built-in Data Types 
+* **Built-in Data Types** 
 Text Type:	str
-Numeric Types:	int, float, complex
-Sequence Types:	list, tuple, range
-Mapping Type:	dict
-Set Types:	set, frozenset
-Boolean Type:	bool
-Binary Types:	bytes, bytearray, memoryview
+### Numeric Types:	int, float, complex
+### Sequence Types:	list, tuple, range
+### Mapping Type:	dict
+### Set Types:	set, frozenset
+### Boolean Type:	bool
+### Binary Types:	bytes, bytearray, memoryview
 ***
 
 

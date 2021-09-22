@@ -1,7 +1,7 @@
 ## Syntax and semantics
-You need to learn how to code in the language to use it.
-The basics are useful, but are there some handy aspects that are unique to the language? Or are
-there some aspects that can be too easily abused?
+___You need to learn how to code in the language to use it.___
+___The basics are useful, but are there some handy aspects that are unique to the language? Or are___
+___there some aspects that can be too easily abused?___
 * Python uses indentation to indicate a block of code.
 
 * Python has no command for declaring a variable. Variables are created when you assign a value to it:

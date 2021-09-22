@@ -2,6 +2,11 @@
 You need to learn how to code in the language to use it.
 The basics are useful, but are there some handy aspects that are unique to the language? Or are
 there some aspects that can be too easily abused?
+* Python uses indentation to indicate a block of code.
+
+* Python has no command for declaring a variable. Variables are created when you assign a value to it:
+x = 10
+y = "Hello, CS2613!"
 
 ## Data Structures and Libraries
 The more you know about the different builtin

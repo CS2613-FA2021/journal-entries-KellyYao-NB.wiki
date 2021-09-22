@@ -16,15 +16,13 @@ y = "Hello, CS2613!"`
 y = int(1)    # y will be 1
 z = float(1)  # z will be 1.0`
 
+* A variable Name must start with A-z or _, can only contain (A-z, 0-9, and _ ), and case-sensitive
+
 * String variables can be declared either by using single or double quotes
 `x = "Kelly"`
 `# is the same as`
 `x = 'Kelly'`
 
-* Variable names are case-sensitive.
-`a = 1
-A = "Kelly"
-#A will not overwrite a`
 
 ## Data Structures and Libraries
 The more you know about the different builtin

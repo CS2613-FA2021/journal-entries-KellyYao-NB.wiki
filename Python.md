@@ -17,9 +17,9 @@ y = int(1)    # y will be 1
 z = float(1)  # z will be 1.0`
 
 * String variables can be declared either by using single or double quotes
-`x = "Kelly"
-# is the same as
-x = 'Kelly'`
+`x = "Kelly"`
+`# is the same as`
+`x = 'Kelly'`
 
 * Variable names are case-sensitive.
 `a = 1

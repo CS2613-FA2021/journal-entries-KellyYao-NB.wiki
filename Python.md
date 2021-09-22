@@ -33,19 +33,19 @@ ___the more you can do with it.___
 
 * **Built-in Data Types** 
 
-Text Type:	str
+	Text Type:	str
 
-Numeric Types:	int, float, complex
+	Numeric Types:	int, float, complex
 
-Sequence Types:	list, tuple, range
+	Sequence Types:	list, tuple, range
 
-Mapping Type:	dict
+	Mapping Type:	dict
 
-Set Types:	set, frozenset
+	Set Types:	set, frozenset
 
-Boolean Type:	bool
+	Boolean Type:	bool
 
-Binary Types:	bytes, bytearray, memoryview
+	Binary Types:	bytes, bytearray, memoryview
 
 ***
 

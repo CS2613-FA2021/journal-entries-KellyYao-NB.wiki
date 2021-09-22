@@ -24,6 +24,8 @@ z = float(1)  # z will be 1.0`
 `x = 'Kelly'`
 
 
+***
+
 ## Data Structures and Libraries
 ___The more you know about the different builtin___
 ___data types, and structures, and the standard and specialized libraries available in the language,___
@@ -48,10 +50,14 @@ declarative, or imperative? Does it pass by value or by pointer/reference? Can y
 typing or just static typing, does it even have types? Does the language support polymorphism or
 inheritance or some similar concepts, what about multiple inheritance?
 
+***
+
 ## Under the Hood
 Do you use the language to script or program? How is it interpreted, compiled,
 built into executables etc. How does the language manage memory? Do you have direct access
 to memory through the language? How good is the language at interfacing with other languages,
 or programs written in other languages, or hardware?
+
+***
 
 ## [See references](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/wiki/Python-References)

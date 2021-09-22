@@ -37,6 +37,8 @@ Mapping Type:	dict
 Set Types:	set, frozenset
 Boolean Type:	bool
 Binary Types:	bytes, bytearray, memoryview
+***
+
 
 ## Supported Paradigms
 This is where you can really start to understand how you are supposed

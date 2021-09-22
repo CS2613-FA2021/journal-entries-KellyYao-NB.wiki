@@ -5,8 +5,11 @@ there some aspects that can be too easily abused?
 * Python uses indentation to indicate a block of code.
 
 * Python has no command for declaring a variable. Variables are created when you assign a value to it:
-x = 10
-y = "Hello, CS2613!"
+`x = 10
+y = "Hello, CS2613!"`
+
+* Comments start with a #, and Python will render the rest of the line as a comment
+`#This is a comment.`
 
 ## Data Structures and Libraries
 The more you know about the different builtin

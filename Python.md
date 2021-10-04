@@ -49,6 +49,7 @@ ___the more you can do with it.___
 
 
 * **Data Structures** 
+
 **Reference https://realpython.com/python-data-structures/**
 ***
 
@@ -61,7 +62,9 @@ typing or just static typing, does it even have types? Does the language support
 inheritance or some similar concepts, what about multiple inheritance?
 
 **Python supports four main programming paradigms: imperative, functional, procedural, and object-oriented. **
+
 **Reference introduction of programming paradigms: https://opensource.com/article/19/10/python-programming-paradigms**
+
 **Reference cons and pros for each programming paradigms: https://www.geeksforgeeks.org/programming-paradigms-in-python/**
 
 ***
@@ -72,8 +75,7 @@ built into executables etc. How does the language manage memory? Do you have dir
 to memory through the language? How good is the language at interfacing with other languages,
 or programs written in other languages, or hardware?
 
-**Variables under the hood in Python** Reference https://www.geeksforgeeks.org/variables-under-the-hood-in-python/
+**Variables under the hood in Python** 
+Reference https://www.geeksforgeeks.org/variables-under-the-hood-in-python/
 
 ***
-
-## [See references](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/wiki/Python-References)

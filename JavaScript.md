@@ -2,28 +2,7 @@
 ___You need to learn how to code in the language to use it.___
 ___The basics are useful, but are there some handy aspects that are unique to the language? Or are___
 ___there some aspects that can be too easily abused?___
-* Python uses indentation to indicate a block of code.
 
-* Python has no command for declaring a variable. Variables are created when you assign a value to it:
-`x = 10
-y = "Hello, CS2613!"`
-
-* Comments start with a #, and Python will render the rest of the line as a comment
-`#This is a comment.`
-
-* Casting
-`x = str(1)    # x will be '1'
-y = int(1)    # y will be 1
-z = float(1)  # z will be 1.0`
-
-* A variable Name must start with A-z or _, can only contain (A-z, 0-9, and _ ), and case-sensitive
-
-* String variables can be declared either by using single or double quotes
-`x = "Kelly"`
-`# is the same as`
-`x = 'Kelly'`
-
-**Reference: https://www.w3schools.com/python/python_syntax.asp**
 ***
 
 ## Data Structures and Libraries
@@ -31,26 +10,22 @@ ___The more you know about the different builtin___
 ___data types, and structures, and the standard and specialized libraries available in the language,___
 ___the more you can do with it.___
 
-* **Built-in Data Types** 
+four types of JavaScript values: 
+* numbers 
+integer, fractional numbers, Infinity, -Infinity, NaN
+* strings 
+``Down on the sea``
+`"Lie on the ocean"`
+`'Float on the ocean'`
+Backtick-quoted strings, usually called template literals, can do a few more tricks. Apart from being able to span lines, they can also embed other values.
 
-	Text Type:	str
+``half of 100 is ${100 / 2}``
+When you write something inside ${} in a template literal, its result will be computed, converted to a string, and included at that position. The example produces “half of 100 is 50”.
 
-	Numeric Types:	int, float, complex
+* Booleans 
+* undefined values.
 
-	Sequence Types:	list, tuple, range
-
-	Mapping Type:	dict
-
-	Set Types:	set, frozenset
-
-	Boolean Type:	bool
-
-	Binary Types:	bytes, bytearray, memoryview
-
-
-* **Data Structures** 
-
-**Reference https://realpython.com/python-data-structures/**
+Such values are created by typing in their name (true, null) or value (13, "abc"). You can combine and transform values with operators. We saw binary operators for arithmetic (+, -, *, /, and %), string concatenation (+), comparison (==, !=, ===, !==, <, >, <=, >=), and logic (&&, ||), as well as several unary operators (- to negate a number, ! to negate logically, and typeof to find a value’s type) and a ternary operator (?:) to pick one of two values based on a third value
 ***
 
 ## Supported Paradigms
@@ -61,12 +36,6 @@ declarative, or imperative? Does it pass by value or by pointer/reference? Can y
 typing or just static typing, does it even have types? Does the language support polymorphism or
 inheritance or some similar concepts, what about multiple inheritance?
 
-**Python supports four main programming paradigms: imperative, functional, procedural, and object-oriented. **
-
-**Reference introduction of programming paradigms: https://opensource.com/article/19/10/python-programming-paradigms**
-
-**Reference cons and pros for each programming paradigms: https://www.geeksforgeeks.org/programming-paradigms-in-python/**
-
 ***
 
 ## Under the Hood
@@ -75,7 +44,5 @@ built into executables etc. How does the language manage memory? Do you have dir
 to memory through the language? How good is the language at interfacing with other languages,
 or programs written in other languages, or hardware?
 
-**Variables under the hood in Python** 
-Reference https://www.geeksforgeeks.org/variables-under-the-hood-in-python/
 
 ***

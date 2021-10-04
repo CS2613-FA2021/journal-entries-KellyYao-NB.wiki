@@ -10,7 +10,7 @@ ___The more you know about the different builtin___
 ___data types, and structures, and the standard and specialized libraries available in the language,___
 ___the more you can do with it.___
 
-**four types of JavaScript values:**
+* **four types of JavaScript values:**
 
 **numbers**
 

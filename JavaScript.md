@@ -13,7 +13,9 @@ ___the more you can do with it.___
 four types of JavaScript values: 
 * numbers 
 integer, fractional numbers, Infinity, -Infinity, NaN
+
 * strings 
+
 ``Down on the sea``
 `"Lie on the ocean"`
 `'Float on the ocean'`

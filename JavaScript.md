@@ -11,11 +11,11 @@ ___data types, and structures, and the standard and specialized libraries availa
 ___the more you can do with it.___
 
 four types of JavaScript values: 
-** numbers **
+**numbers**
 
 integer, fractional numbers, Infinity, -Infinity, NaN
 
-** strings **
+**strings**
 
 ``Down on the sea``
 `"Lie on the ocean"`
@@ -25,9 +25,9 @@ Backtick-quoted strings, usually called template literals, can do a few more tri
 ``half of 100 is ${100 / 2}``
 When you write something inside ${} in a template literal, its result will be computed, converted to a string, and included at that position. The example produces “half of 100 is 50”.
 
-** Booleans **
+**Booleans**
 
-** undefined values**
+**undefined values**
 
 Such values are created by typing in their name (true, null) or value (13, "abc"). You can combine and transform values with operators. We saw binary operators for arithmetic (+, -, *, /, and %), string concatenation (+), comparison (==, !=, ===, !==, <, >, <=, >=), and logic (&&, ||), as well as several unary operators (- to negate a number, ! to negate logically, and typeof to find a value’s type) and a ternary operator (?:) to pick one of two values based on a third value
 ***

@@ -23,7 +23,7 @@ z = float(1)  # z will be 1.0`
 `# is the same as`
 `x = 'Kelly'`
 
-
+**Reference: https://www.w3schools.com/python/python_syntax.asp**
 ***
 
 ## Data Structures and Libraries
@@ -49,7 +49,7 @@ ___the more you can do with it.___
 
 
 * **Data Structures** 
-https://realpython.com/python-data-structures/
+**Reference https://realpython.com/python-data-structures/**
 ***
 
 

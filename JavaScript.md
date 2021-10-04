@@ -10,7 +10,7 @@ ___The more you know about the different builtin___
 ___data types, and structures, and the standard and specialized libraries available in the language,___
 ___the more you can do with it.___
 
-four types of JavaScript values: 
+**four types of JavaScript values: **
 
 **numbers**
 
@@ -34,6 +34,8 @@ When you write something inside ${} in a template literal, its result will be co
 **undefined values**
 
 There are two special values, written **null** and **undefined**, that are used to denote the absence of a meaningful value. They are themselves values, but they carry no information.
+
+**Summary**
 
 Such values are created by typing in their name (true, null) or value (13, "abc"). You can combine and transform values with operators. We saw binary operators for arithmetic (+, -, *, /, and %), string concatenation (+), comparison (==, !=, ===, !==, <, >, <=, >=), and logic (&&, ||), as well as several unary operators (- to negate a number, ! to negate logically, and typeof to find a value’s type) and a ternary operator (?:) to pick one of two values based on a third value
 ***

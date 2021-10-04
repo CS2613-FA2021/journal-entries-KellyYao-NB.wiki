@@ -47,11 +47,13 @@ ___the more you can do with it.___
 
 	Binary Types:	bytes, bytearray, memoryview
 
+
+* **Data Structures** 
+https://realpython.com/python-data-structures/
 ***
 
 
-Data Structures 
-https://realpython.com/python-data-structures/
+
 
 
 ## Supported Paradigms

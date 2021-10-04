@@ -52,10 +52,6 @@ ___the more you can do with it.___
 **Reference https://realpython.com/python-data-structures/**
 ***
 
-
-
-
-
 ## Supported Paradigms
 This is where you can really start to understand how you are supposed
 to use the language. How have the basic building blocks been abstracted? Does the language
@@ -64,6 +60,10 @@ declarative, or imperative? Does it pass by value or by pointer/reference? Can y
 typing or just static typing, does it even have types? Does the language support polymorphism or
 inheritance or some similar concepts, what about multiple inheritance?
 
+**Python supports four main programming paradigms: imperative, functional, procedural, and object-oriented. **
+**Reference introduction of programming paradigms: https://opensource.com/article/19/10/python-programming-paradigms**
+**Reference cons and pros for each programming paradigms: https://www.geeksforgeeks.org/programming-paradigms-in-python/**
+
 ***
 
 ## Under the Hood
@@ -71,6 +71,8 @@ Do you use the language to script or program? How is it interpreted, compiled,
 built into executables etc. How does the language manage memory? Do you have direct access
 to memory through the language? How good is the language at interfacing with other languages,
 or programs written in other languages, or hardware?
+
+**Variables under the hood in Python** Reference https://www.geeksforgeeks.org/variables-under-the-hood-in-python/
 
 ***
 

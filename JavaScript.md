@@ -10,34 +10,34 @@ ___The more you know about the different builtin___
 ___data types, and structures, and the standard and specialized libraries available in the language,___
 ___the more you can do with it.___
 
-* **four types of JavaScript values:**
+* **Four types of JavaScript values:**
 
-**numbers**
+> **numbers**
 
-integer, fractional numbers, Infinity, -Infinity, NaN
+> integer, fractional numbers, Infinity, -Infinity, NaN
 
-**strings**
+> **strings**
 
-``Down on the sea``
-`"Lie on the ocean"`
-`'Float on the ocean'`
-Backtick-quoted strings, usually called template literals, can do a few more tricks. Apart from being able to span lines, they can also embed other values.
+> ``Down on the sea``
+> `"Lie on the ocean"`
+> `'Float on the ocean'`
+> Backtick-quoted strings, usually called template literals, can do a few more tricks. Apart from being able to span lines, they can also embed other values.
 
-``half of 100 is ${100 / 2}``
-When you write something inside ${} in a template literal, its result will be computed, converted to a string, and included at that position. The example produces “half of 100 is 50”.
+> ``half of 100 is ${100 / 2}``
+> When you write something inside ${} in a template literal, its result will be computed, converted to a string, and included at that position. The example produces “half of 100 is 50”.
 
-**Booleans**
+> **Booleans**
 
-`console.log(NaN == NaN)`
-`// → false`
+> `console.log(NaN == NaN)`
+> `// → false`
 
-**undefined values**
+> **undefined values**
 
-There are two special values, written **null** and **undefined**, that are used to denote the absence of a meaningful value. They are themselves values, but they carry no information.
+> There are two special values, written **null** and **undefined**, that are used to denote the absence of a meaningful value. They are themselves values, but they carry no information.
 
-**Summary**
+> **Summary**
 
-Such values are created by typing in their name (true, null) or value (13, "abc"). You can combine and transform values with operators. We saw binary operators for arithmetic (+, -, *, /, and %), string concatenation (+), comparison (==, !=, ===, !==, <, >, <=, >=), and logic (&&, ||), as well as several unary operators (- to negate a number, ! to negate logically, and typeof to find a value’s type) and a ternary operator (?:) to pick one of two values based on a third value
+> Such values are created by typing in their name (true, null) or value (13, "abc"). You can combine and transform values with operators. We saw binary operators for arithmetic (+, -, *, /, and %), string concatenation (+), comparison (==, !=, ===, !==, <, >, <=, >=), and logic (&&, ||), as well as several unary operators (- to negate a number, ! to negate logically, and typeof to find a value’s type) and a ternary operator (?:) to pick one of two values based on a third value
 ***
 
 ## Supported Paradigms

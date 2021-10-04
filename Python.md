@@ -50,6 +50,10 @@ ___the more you can do with it.___
 ***
 
 
+Data Structures 
+https://realpython.com/python-data-structures/
+
+
 ## Supported Paradigms
 This is where you can really start to understand how you are supposed
 to use the language. How have the basic building blocks been abstracted? Does the language

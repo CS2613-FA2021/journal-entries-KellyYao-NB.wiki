@@ -27,6 +27,7 @@ Backtick-quoted strings, usually called template literals, can do a few more tri
 When you write something inside ${} in a template literal, its result will be computed, converted to a string, and included at that position. The example produces “half of 100 is 50”.
 
 **Booleans**
+
 `console.log(NaN == NaN)`
 `// → false`
 

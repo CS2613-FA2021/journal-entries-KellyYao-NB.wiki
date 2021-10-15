@@ -62,3 +62,4 @@ or programs written in other languages, or hardware?
 
 
 ***
+## [References](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/wiki/JavaScript-Reference)

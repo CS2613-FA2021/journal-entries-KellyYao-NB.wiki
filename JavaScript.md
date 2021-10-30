@@ -51,6 +51,18 @@ declarative, or imperative? Does it pass by value or by pointer/reference? Can y
 typing or just static typing, does it even have types? Does the language support polymorphism or
 inheritance or some similar concepts, what about multiple inheritance?
 ![by Dr.Derek Austin](https://miro.medium.com/max/3033/1*Auy48pC39ps3AXEk-9WseA.png)
+
+JavaScript has been designed to combine a functional paradigm with a prototypical object-oriented paradigm.
+In functional programming, functions are first-class citizens, meaning that they are used as values. That is the most typical mark of functional programming in JavaScript. Look at this example that uses function as a value.
+`const myFunction = function(event) {
+  event.preventDefault();
+};
+// function is stored in the variable myFunction
+
+document.getElementById('#turtleLink').addEventListener('click', myFunction);
+// myFunction is used as an argument for addEventListener function`
+
+
 ***
 
 ## Under the Hood

@@ -50,7 +50,7 @@ support object-oriented, functional, logical and/or procedural programming? Can 
 declarative, or imperative? Does it pass by value or by pointer/reference? Can you use dynamic
 typing or just static typing, does it even have types? Does the language support polymorphism or
 inheritance or some similar concepts, what about multiple inheritance?
-
+![by Dr.Derek Austin](https://miro.medium.com/max/3033/1*Auy48pC39ps3AXEk-9WseA.png)
 ***
 
 ## Under the Hood

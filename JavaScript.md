@@ -133,6 +133,37 @@ built into executables etc. How does the language manage memory? Do you have dir
 to memory through the language? How good is the language at interfacing with other languages,
 or programs written in other languages, or hardware?
 
+The first thing you need to know about this language is that all the code you write gets executed within an environment called the “execution context.” Let’s dig into this, because it is fundamental to understanding JavaScript at a deeper level.
+
+**Execution Context Creation**
+The first thing the JavaScript engine creates before it starts to execute code is the “global execution context.” Once this gets created, a parser scans every single line of your code, looking for variables and functions. Basically, it takes a look at the things you want to use and sets aside memory space for each of them, allowing you to invoke functions and variables prior to their declaration
+**Functions**
+Functions have a particular behavior in regard to the execution context. 
+![function](https://gorillalogic.com/wp-content/uploads/2019/08/image6-300x151.png)
+
+Right after the creation phase, the execution phase is triggered. In this phase, each function invocation creates a new execution context, and each context is placed one on top of the other in what’s called the “execution stack.” Whichever one is on top is the one that’s currently running. 
+
+![execution stack](https://gorillalogic.com/wp-content/uploads/2019/08/image5.png)
+
+Each new context will have its own space for variables and functions, which means it will go through the creation phase and then execute the code line by line within the function. If it happens to find another function invocation, the execution of the current function stops, and another execution context gets created on top of that, starting a new cycle.
+
+When the function on top of the stack finishes, it gets “popped off” the stack; then, the next function gets executed, and the process is repeated until it gets to the global execution context at the bottom of the stack.
+
+**Execution Context and Variable Environment**
+
+Basically, a variable environment is where the variables live and how they relate to each other in memory. 
+
+Let’s analyze the following code and its output:
+
+![code sample](https://gorillalogic.com/wp-content/uploads/2019/08/image2-300x219.png)
+
+![output](https://gorillalogic.com/wp-content/uploads/2019/08/image7-300x62.png)
+
+the first thing that gets created is the “global execution context,” and all functions and variables like the one declared in line 12 are put into memory. Then, the execution phase starts, and the variable declared in line 12 gets a value of “1.”
+
+When the execution hits the invocation of the “function first()”, a new execution context gets created for that function, and the variable declared in line 7 will be put into this new context variable environment.
+
+Even though the variables declared have the same name, they are unique in memory because each of them was defined within different execution contexts. That’s why the output looks like it does.
 
 ***
 ## [References](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/wiki/JavaScript-Reference)

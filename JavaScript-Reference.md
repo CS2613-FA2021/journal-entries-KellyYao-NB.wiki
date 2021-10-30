@@ -1,3 +1,5 @@
 Please put all the reference links in this page
 
 JavaScript values, types and operators: https://eloquentjavascript.net/01_values.html
+
+JavaScript Programming Paradigms: https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb

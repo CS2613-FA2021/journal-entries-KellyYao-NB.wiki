@@ -52,15 +52,77 @@ typing or just static typing, does it even have types? Does the language support
 inheritance or some similar concepts, what about multiple inheritance?
 ![by Dr.Derek Austin](https://miro.medium.com/max/3033/1*Auy48pC39ps3AXEk-9WseA.png)
 
-JavaScript has been designed to combine a functional paradigm with a prototypical object-oriented paradigm.
+**JavaScript has been designed to combine a functional paradigm with a prototypical object-oriented paradigm.**
 In functional programming, functions are first-class citizens, meaning that they are used as values. That is the most typical mark of functional programming in JavaScript. Look at this example that uses function as a value.
-`const myFunction = function(event) {
-  event.preventDefault();
-};
-// function is stored in the variable myFunction
+`const myFunction = function(event) {`
 
-document.getElementById('#turtleLink').addEventListener('click', myFunction);
-// myFunction is used as an argument for addEventListener function`
+`  event.preventDefault();`
+
+`};`
+
+`// function is stored in the variable myFunction`
+
+`document.getElementById('#turtleLink').addEventListener('click', myFunction);`
+
+`// myFunction is used as an argument for addEventListener function`
+
+**Procedural code uses procedures to manage its structure.**
+A procedure is simply a set of actions run in a specific order that you are able to call repeatedly 
+`const myProcedure = () => {`
+
+`  const article = document.querySelector('article');`
+
+`  let ArticleOffsetTop ;`
+
+`  if(article !== undefined) {`
+
+`    ArticleOffsetTop  = article.offetTop;`
+
+`  }`
+
+`  const mainMenu = document.querySelector('.MainMenu');`
+
+`  let MainMenuClientHeight;`
+
+`  if(mainMenu !== undefined) {`
+
+`    MainMenuClientHeight = mainMenu.clientHeight;`
+
+`  }`
+
+`  const result = ArticleOffsetTop - MainMenuClientHeight;`
+
+`  return result;`
+
+`}`
+
+**In object-oriented programming, we build objects that have a unique inner state that they expose through methods.**
+
+`class myClass {`
+
+`  constructor(myValue) {`
+
+`  	this.myValue = myValue;`
+
+`  }`
+
+`  myMethod() {`
+
+`    this.myValue = this.myValue.toUpperCase();`
+
+`  }`
+
+`};`
+
+``
+
+`const myObject = new myClass('turtle');`
+
+`myObject.myMethod();`
+
+`console.log(myObject.myValue);`
+
+`// => 'TURTLE'`
 
 
 ***

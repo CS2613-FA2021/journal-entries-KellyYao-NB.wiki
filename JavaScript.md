@@ -2,6 +2,7 @@
 ___You need to learn how to code in the language to use it.___
 ___The basics are useful, but are there some handy aspects that are unique to the language? Or are___
 ___there some aspects that can be too easily abused?___
+
 JavaScript (JS) is a lightweight, interpreted, or just-in-time compiled programming language with first-class functions. While it is most well-known as the scripting language for Web pages, many non-browser environments also use it, such as Node.js, Apache CouchDB and Adobe Acrobat. JavaScript is a prototype-based, multi-paradigm, single-threaded, dynamic language, supporting object-oriented, imperative, and declarative (e.g. functional programming) styles.
 
 ***

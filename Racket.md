@@ -25,3 +25,9 @@ Racket is a general purpose, multi-paradigm programming language in the Lisp/Sch
 **Supported Paradigms**
 
 **Under the Hood**
+
+**Lesson and Learnt**
+
+Add comments to a instructor provided program
+
+Add a video to record debugging this program 

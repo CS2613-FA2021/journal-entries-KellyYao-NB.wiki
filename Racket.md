@@ -33,3 +33,4 @@ Add comments to a instructor provided program
 ![aaa]([Imgur](https://imgur.com/IusBRjc))
 
 Add a video to record debugging this program 
+![video]([Imgur](https://imgur.com/nMJ516V))

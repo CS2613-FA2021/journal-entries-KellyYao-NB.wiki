@@ -1,3 +1,6 @@
+
+***
+
 **Syntax and semantics**
 
 Racket is a general purpose, multi-paradigm programming language in the Lisp/Scheme family.

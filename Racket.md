@@ -246,7 +246,49 @@ This syntax is used for all function applications. Racket does not use infix not
 ***
 
 # **Under the Hood**
+**Function definition**
+A function definition is really the same as a non-function definition, and a function name does not have to be used in a function call. A function is just another kind of value, though the printed form is necessarily less complete than the printed form of a number or string.
 
+Examples:
+
+`> piece`
+
+`#<procedure:piece>`
+
+`> substring`
+
+`#<procedure:substring>`
+
+A function definition can include multiple expressions for the function’s body. In that case, only the value of the last expression is returned when the function is called. The other expressions are evaluated only for some side-effect, such as printing.
+
+Examples:
+
+`(define (bake flavor)`
+
+  `(printf "preheating oven...\n")`
+
+  `(string-append flavor " pie"))`
+ 
+`> (bake "apple")`
+
+`preheating oven...`
+
+`"apple pie"`
+
+
+Racket programmers prefer to avoid side-effects, so a definition usually has just one expression in its body. It’s important, though, to understand that multiple expressions are allowed in a definition body, because it explains why the following nobake function fails to include its argument in its result:
+
+
+`(define (nobake flavor)`
+
+  `string-append flavor "jello")`
+ 
+
+`> (nobake "green")`
+
+`"jello"`
+
+Within nobake, there are no parentheses around string-append flavor "jello", so they are three separate expressions instead of one function-call expression. The expressions string-append and flavor are evaluated, but the results are never used. Instead, the result of the function is just the result of the final expression, "jello".
 
 
 

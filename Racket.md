@@ -258,3 +258,7 @@ Add comments to a instructor provided program
 ![program with comments](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/blob/main/A%20program%20example.png)
 
 ***
+
+# **Reference**
+
+***

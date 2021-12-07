@@ -190,7 +190,81 @@ MATLAB provides various functions for converting, a value from one data type to 
      num2cell	Convert array to cell array with consistently sized cells
      struct2cell	Convert structure to cell array
 
+**Functions**
 
+A function is a group of statements that together perform a task. In MATLAB, functions are defined in separate files. The name of the file and of the function should be the same.
+
+Functions operate on variables within their own workspace, which is also called the local workspace, separate from the workspace you access at the MATLAB command prompt which is called the base workspace.
+
+Functions can accept more than one input arguments and may return more than one output arguments.
+
+Syntax of a function statement is −
+
+     function [out1,out2, ..., outN] = myfun(in1,in2,in3, ..., inN)
+Example
+The following function named mymax should be written in a file named mymax.m. It takes five numbers as argument and returns the maximum of the numbers.
+
+Create a function file, named mymax.m and type the following code in it −
+
+     function max = mymax(n1, n2, n3, n4, n5)
+
+     %This function calculates the maximum of the
+     % five numbers given as input
+     max =  n1;
+     if(n2 > max)
+        max = n2;
+     end
+     if(n3 > max)
+        max = n3;
+     end
+     if(n4 > max)
+        max = n4;
+     end
+     if(n5 > max)
+        max = n5;
+     end
+The first line of a function starts with the keyword function. It gives the name of the function and order of arguments. In our example, the mymax function has five input arguments and one output argument.
+
+The comment lines that come right after the function statement provide the help text. These lines are printed when you type −
+
+     help mymax
+MATLAB will execute the above statement and return the following result −
+
+This function calculates the maximum of the five numbers given as input
+You can call the function as −
+
+     mymax(34, 78, 89, 23, 11)
+MATLAB will execute the above statement and return the following result −
+
+     ans = 89
+
+**Anonymous Functions**
+
+An anonymous function is like an inline function in traditional programming languages, defined within a single MATLAB statement. It consists of a single MATLAB expression and any number of input and output arguments.
+
+You can define an anonymous function right at the MATLAB command line or within a function or script.
+
+This way you can create simple functions without having to create a file for them.
+
+The syntax for creating an anonymous function from an expression is
+
+     f = @(arglist)expression
+Example
+In this example, we will write an anonymous function named power, which will take two numbers as input and return first number raised to the power of the second number.
+
+Create a script file and type the following code in it −
+
+     power = @(x, n) x.^n;
+     result1 = power(7, 3)
+     result2 = power(49, 0.5)
+     result3 = power(10, -10)
+     result4 = power (4.5, 1.5)
+When you run the file, it displays −
+
+     result1 =  343
+     result2 =  7
+     result3 =  1.0000e-10
+     result4 =  9.5459
 ***
 
 # **Supported Paradigms**

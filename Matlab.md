@@ -1,191 +1,218 @@
-Syntax and semantics
+
+***
+
+# **Syntax and semantics**
+
 Racket is a general purpose, multi-paradigm programming language in the Lisp/Scheme family.
 
-#lang racket ; defines the language we are using
+> `#lang racket ; defines the language we are using`
 
-;;; Comments
+> `;;; Comments`
 
-;; Single line comments start with a semicolon
+> `;; Single line comments start with a semicolon`
 
-#| Block comments can span multiple lines and... #| they can be nested! |# |#
+> `#| Block comments`
+>    `can span multiple lines and...`
+>     `#|`
+>        `they can be nested!`
+>     `|#`
+> `|#`
 
-Primitive Datatypes and Operators
-;;; Numbers
 
-9999999999999999999999 ; integers
 
-#b111 ; binary => 7
+## **Primitive Datatypes and Operators**
 
-#o111 ; octal => 73
+`;;; Numbers`
 
-#x111 ; hexadecimal => 273
+`9999999999999999999999 ; integers`
 
-3.14 ; reals
+`#b111                  ; binary => 7`
 
-6.02e+23
+`#o111                  ; octal => 73`
 
-1/2 ; rationals
+`#x111                  ; hexadecimal => 273`
 
-1+2i ; complex numbers
+`3.14                   ; reals`
 
-;; Function application is written (f x y z ...)
+`6.02e+23`
 
-;; where f is a function and x, y, z, ... are operands
+`1/2                    ; rationals`
 
-;; If you want to create a literal list of data, use ' to stop it from
+`1+2i                   ; complex numbers`
 
-;; being evaluated
+`;; Function application is written (f x y z ...)`
 
-'(+ 1 2) ; => (+ 1 2)
+`;; where f is a function and x, y, z, ... are operands`
 
-;; Now, some arithmetic operations
+`;; If you want to create a literal list of data, use ' to stop it from`
 
-(+ 1 1) ; => 2
+`;; being evaluated`
 
-(- 8 1) ; => 7
+`'(+ 1 2) ; => (+ 1 2)`
 
-;;; Booleans
+`;; Now, some arithmetic operations`
 
-#t ; for true
+`(+ 1 1)  ; => 2`
 
-#f ; for false -- any value other than #f is true
+`(- 8 1)  ; => 7`
 
-(not #t) ; => #f
+`;;; Booleans`
 
-(and 0 #f (error "doesn't get here")) ; => #f
+` #t ; for true`
 
-(or #f 0 (error "doesn't get here")) ; => 0
+`#f ; for false -- any value other than #f is true`
 
-;;; Characters
+`(not #t) ; => #f`
 
-#\A ; => #\A
+`(and 0 #f (error "doesn't get here")) ; => #f`
 
-#\λ ; => #\λ
+`(or #f 0 (error "doesn't get here"))  ; => 0`
 
-;;; Strings are fixed-length array of characters.
+`;;; Characters`
 
-"Hello, world!"
+`#\A ; => #\A`
 
-"Benjamin \"Bugsy\" Siegel" ; backslash is an escaping character
+` #\λ ; => #\λ`
 
-;; Strings can be added too!
+`;;; Strings are fixed-length array of characters.`
 
-(string-append "Hello " "world!") ; => "Hello world!"
+`"Hello, world!"`
 
-;; A string can be treated like a list of characters
+`"Benjamin \"Bugsy\" Siegel"   ; backslash is an escaping character`
 
-(string-ref "Apple" 0) ; => #\A
+`;; Strings can be added too!`
 
-;; format can be used to format strings:
+`(string-append "Hello " "world!") ; => "Hello world!"`
 
-(format "~a can be ~a" "strings" "formatted")
+`;; A string can be treated like a list of characters`
 
-;; Printing is pretty easy
+`(string-ref "Apple" 0) ; => #\A`
 
-(printf "I'm Racket. Nice to meet you!\n")
+`;; format can be used to format strings:`
 
-Data Structures and Libraries
-Pairs (immutable)
+`(format "~a can be ~a" "strings" "formatted")`
 
-;; cons' constructs pairs, car' and cdr' extract the first`
+`;; Printing is pretty easy`
 
-;; and second elements
+`(printf "I'm Racket. Nice to meet you!\n")`
 
-(cons 1 2) ; => '(1 . 2)
+***
 
-(car (cons 1 2)) ; => 1
 
-(cdr (cons 1 2)) ; => 2
 
-Lists
+# **Data Structures and Libraries**
 
-;; Lists are linked-list data structures, made of cons' pairs and end`
+**Pairs (immutable)**
 
-;; with a null' (or '()) to mark the end of the list`
+`;; `cons' constructs pairs, `car' and `cdr' extract the first`
 
-(cons 1 (cons 2 (cons 3 null))) ; => '(1 2 3)
+`;; and second elements`
 
-;; list' is a convenience variadic constructor for lists`
+`(cons 1 2) ; => '(1 . 2)`
 
-(list 1 2 3) ; => '(1 2 3)
+`(car (cons 1 2)) ; => 1`
 
-;; a quote can also be used for a literal list value
+`(cdr (cons 1 2)) ; => 2`
 
-'(1 2 3) ; => '(1 2 3)
 
-;; a quasiquote (represented by the backtick character) with commas
 
-;; can be used to evaluate functions
+**Lists**
+
+`;; Lists are linked-list data structures, made of `cons' pairs and end`
+
+`;; with a `null' (or '()) to mark the end of the list`
+
+`(cons 1 (cons 2 (cons 3 null))) ; => '(1 2 3)`
+
+`;; `list' is a convenience variadic constructor for lists`
+
+`(list 1 2 3) ; => '(1 2 3)`
+
+`;; a quote can also be used for a literal list value`
+
+`'(1 2 3) ; => '(1 2 3)`
+
+`;; a quasiquote (represented by the backtick character) with commas `
+
+`;; can be used to evaluate functions`
 
 ``(1 ,(+ 1 1) 3) ; => '(1 2 3)`
 
-Vectors
 
-;; Vectors are fixed-length arrays
 
-#(1 2 3) ; => '#(1 2 3)
+**Vectors**
 
-;; Use vector-append' to add vectors together`
+`;; Vectors are fixed-length arrays`
 
-(vector-append #(1 2 3) #(4 5 6)) ; => #(1 2 3 4 5 6)
+`#(1 2 3) ; => '#(1 2 3)`
 
-Sets
+`;; Use `vector-append' to add vectors together`
 
-;; Create a set from a list
+`(vector-append #(1 2 3) #(4 5 6)) ; => #(1 2 3 4 5 6)`
 
-(list->set '(1 2 3 1 2 3 3 2 1 3 2 1)) ; => (set 1 2 3)
 
-;; Add a member with set-add'`
+**Sets**
 
-;; (Functional: returns the extended set rather than mutate the input)
+`;; Create a set from a list`
 
-(set-add (set 1 2 3) 4) ; => (set 1 2 3 4)
+`(list->set '(1 2 3 1 2 3 3 2 1 3 2 1)) ; => (set 1 2 3)`
 
-;; Remove one with set-remove'`
+`;; Add a member with `set-add'`
 
-(set-remove (set 1 2 3) 1) ; => (set 2 3)
+`;; (Functional: returns the extended set rather than mutate the input)`
 
-;; Test for existence with set-member?'`
+`(set-add (set 1 2 3) 4) ; => (set 1 2 3 4)`
 
-(set-member? (set 1 2 3) 1) ; => #t
+`;; Remove one with `set-remove'`
 
-(set-member? (set 1 2 3) 4) ; => #f
+`(set-remove (set 1 2 3) 1) ; => (set 2 3)`
 
-Hashes
+`;; Test for existence with `set-member?'`
 
-;; Create an immutable hash table (mutable example below)
+`(set-member? (set 1 2 3) 1) ; => #t`
 
-(define m (hash 'a 1 'b 2 'c 3))
+`(set-member? (set 1 2 3) 4) ; => #f`
 
-;; Retrieve a value
 
-(hash-ref m 'a) ; => 1
+**Hashes**
 
-;; Retrieving a non-present value is an exception
+`;; Create an immutable hash table (mutable example below)`
 
-; (hash-ref m 'd) => no value found
+`(define m (hash 'a 1 'b 2 'c 3))`
 
-;; You can provide a default value for missing keys
+`;; Retrieve a value`
 
-(hash-ref m 'd 0) ; => 0
+`(hash-ref m 'a) ; => 1`
 
-;; Use hash-set' to extend an immutable hash table`
+`;; Retrieving a non-present value is an exception`
 
-;; (Returns the extended hash instead of mutating it)
+`; (hash-ref m 'd) => no value found`
 
-(define m2 (hash-set m 'd 4))
+`;; You can provide a default value for missing keys`
 
-m2 ; => '#hash((b . 2) (a . 1) (d . 4) (c . 3))
+`(hash-ref m 'd 0) ; => 0`
 
-Supported Paradigms
-Functional
-Imperative
-Logic
-Meta
-Modular
-Object-Oriented
-Reflective
-Functional programming languages
+`;; Use `hash-set' to extend an immutable hash table`
+
+`;; (Returns the extended hash instead of mutating it)`
+
+`(define m2 (hash-set m 'd 4))`
+
+`m2 ; => '#hash((b . 2) (a . 1) (d . 4) (c . 3))`
+
+
+***
+
+# **Supported Paradigms**
+* Functional
+* Imperative
+* Logic 
+* Meta 
+* Modular
+* Object-Oriented
+* Reflective
+
+**Functional programming languages**
 
 It focus more on the application of functions (also called procedures) to already-computed values in order to create new values. Mutation is present in Racket but is de-emphasized.
 
@@ -193,66 +220,86 @@ A Racket program is a sequence of definitions and expressions. When one runs a p
 
 The simplest expressions are just values. Here are some examples of Racket values.
 
-42
+`42`
 
--1267650600228229401496703205376
+`-1267650600228229401496703205376`
 
-22/7
+`22/7`
 
-3.14159
+`3.14159`
 
 Racket supports exact representation of unbounded integers and rational numbers. The approximation to pi in the fourth line above is an inexact number, equivalent to a double-precision floating point number. Inexact numbers, besides being produced when an exact rational representation is impossible, are useful when exact computations keep too many digits; there are functions to convert between exact and inexact representations. Many programming language introductions start with a "Hello, world!" program, but an equivalent Racket program is not particularly illustrative. It consists of a single expression made from a single string constant:
 
-"Hello, world!"
+`"Hello, world!"`
 
 An expression can also be the application of a pre-defined function (one provided by the Racket language) to a number of argument expressions. We construct such an application with an open parenthesis, followed by the name of the function, followed by the argument expressions separated by spaces, followed by a close parenthesis. Here’s an example, typed after the prompt (>) in the Interactions window, with the result shown:
 
-> (max 3 -2 4.1 1/3) 4.1
+`> (max 3 -2 4.1 1/3)`
+`4.1`
 
 This syntax is used for all function applications. Racket does not use infix notation for common arithmetic operations. + is a function that takes an arbitrary number of numerical arguments.
 
-> (* (+ 1 2 3) (- 4 5 6) (/ 7 8 9)) -49/12
+`> (* (+ 1 2 3) (- 4 5 6) (/ 7 8 9))`
+`-49/12`
 
-Under the Hood
-Function definition A function definition is really the same as a non-function definition, and a function name does not have to be used in a function call. A function is just another kind of value, though the printed form is necessarily less complete than the printed form of a number or string.
+
+***
+
+# **Under the Hood**
+**Function definition**
+A function definition is really the same as a non-function definition, and a function name does not have to be used in a function call. A function is just another kind of value, though the printed form is necessarily less complete than the printed form of a number or string.
 
 Examples:
 
-> piece
+`> piece`
 
-#<procedure:piece>
+`#<procedure:piece>`
 
-> substring
+`> substring`
 
-#<procedure:substring>
+`#<procedure:substring>`
 
 A function definition can include multiple expressions for the function’s body. In that case, only the value of the last expression is returned when the function is called. The other expressions are evaluated only for some side-effect, such as printing.
 
 Examples:
 
-(define (bake flavor)
+`(define (bake flavor)`
 
-(printf "preheating oven...\n")
+  `(printf "preheating oven...\n")`
 
-(string-append flavor " pie"))
+  `(string-append flavor " pie"))`
+ 
+`> (bake "apple")`
 
-> (bake "apple")
+`preheating oven...`
 
-preheating oven...
+`"apple pie"`
 
-"apple pie"
 
 Racket programmers prefer to avoid side-effects, so a definition usually has just one expression in its body. It’s important, though, to understand that multiple expressions are allowed in a definition body, because it explains why the following nobake function fails to include its argument in its result:
 
-(define (nobake flavor)
 
-string-append flavor "jello")
+`(define (nobake flavor)`
 
-> (nobake "green")
+  `string-append flavor "jello")`
+ 
 
-"jello"
+`> (nobake "green")`
+
+`"jello"`
 
 Within nobake, there are no parentheses around string-append flavor "jello", so they are three separate expressions instead of one function-call expression. The expressions string-append and flavor are evaluated, but the results are never used. Instead, the result of the function is just the result of the final expression, "jello".
 
-Lesson and Learnt
+
+
+***
+
+# **Lesson and Learnt**
+
 Add comments to a instructor provided program
+![program with comments](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/blob/main/A%20program%20example.png)
+
+***
+
+# **[References](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/wiki/Reference)**
+***

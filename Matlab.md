@@ -3,7 +3,9 @@
 
 # **Syntax and semantics**
 
-Racket is a general purpose, multi-paradigm programming language in the Lisp/Scheme family.
+MATLAB environment behaves like a super-complex calculator. You can enter commands at the >> command prompt.
+
+MATLAB is an interpreted environment. In other words, you give a command and MATLAB executes it right away.
 
 > `#lang racket ; defines the language we are using`
 

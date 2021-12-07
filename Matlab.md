@@ -7,200 +7,188 @@ MATLAB environment behaves like a super-complex calculator. You can enter comman
 
 MATLAB is an interpreted environment. In other words, you give a command and MATLAB executes it right away.
 
-> `#lang racket ; defines the language we are using`
 
-> `;;; Comments`
+Type a valid expression, And press ENTER. When you click the Execute button, or type Ctrl+E, MATLAB executes it immediately and the result returned is −
 
-> `;; Single line comments start with a semicolon`
+    `>> 3^2`
+    `ans =`
+     `9`
 
-> `#| Block comments`
->    `can span multiple lines and...`
->     `#|`
->        `they can be nested!`
->     `|#`
-> `|#`
+    `>> 7/0`
+    `ans =`
+    `Inf`
+
+Semicolon (;) indicates end of statement. 
+
+    `>> x=3;`
+    `>> y=x+5`
+    `y =`
+     `8`
+The percent symbol (%) is used for indicating a comment line. 
+
+    `>> x=9 % assign the value 9 to x`
+    `x =`
+     `9`
 
 
+## **Naming Variables**
+Variable names consist of a letter followed by any number of letters, digits or underscore.
+MATLAB is case-sensitive.
 
-## **Primitive Datatypes and Operators**
+## **Variables**
 
-`;;; Numbers`
+In MATLAB environment, every variable is an array or matrix.
+You can assign variables in a simple way. For example, it creates a 1-by-1 matrix named x and stores the value 3 in its element. 
 
-`9999999999999999999999 ; integers`
+     `x = 3	       % defining x and initializing it with a value`
 
-`#b111                  ; binary => 7`
+Please note that −
 
-`#o111                  ; octal => 73`
+Once a variable is entered into the system, you can refer to it later.
 
-`#x111                  ; hexadecimal => 273`
+Variables must have values before they are used.
 
-`3.14                   ; reals`
+When an expression returns a result that is not assigned to any variable, the system assigns it to a variable named ans, which can be used later.
 
-`6.02e+23`
+**Creating Vectors**
 
-`1/2                    ; rationals`
+A vector is a one-dimensional array of numbers. MATLAB allows creating two types of vectors −
 
-`1+2i                   ; complex numbers`
+**Row vectors**
 
-`;; Function application is written (f x y z ...)`
+Row vectors are created by enclosing the set of elements in square brackets, using space or comma to delimit the elements.
 
-`;; where f is a function and x, y, z, ... are operands`
+For example,
 
-`;; If you want to create a literal list of data, use ' to stop it from`
+     `r = [7 8 9 10 11]`
+MATLAB will execute the above statement and return the following result −
 
-`;; being evaluated`
+     `r =`
+     
+        `7    8    9   10   11 `
 
-`'(+ 1 2) ; => (+ 1 2)`
+**Column vectors**
 
-`;; Now, some arithmetic operations`
+Column vectors are created by enclosing the set of elements in square brackets, using semicolon(;) to delimit the elements.
 
-`(+ 1 1)  ; => 2`
+     `c = [7;  8;  9;  10; 11]`
 
-`(- 8 1)  ; => 7`
 
-`;;; Booleans`
+**Creating Matrices**
 
-` #t ; for true`
+A matrix is a two-dimensional array of numbers.
 
-`#f ; for false -- any value other than #f is true`
+In MATLAB, a matrix is created by entering each row as a sequence of space or comma separated elements, and end of a row is demarcated by a semicolon. For example, let us create a 3-by-3 matrix as −
 
-`(not #t) ; => #f`
+     `m = [1 2 3; 4 5 6; 7 8 9]`
+MATLAB will execute the above statement and return the following result −
 
-`(and 0 #f (error "doesn't get here")) ; => #f`
-
-`(or #f 0 (error "doesn't get here"))  ; => 0`
-
-`;;; Characters`
-
-`#\A ; => #\A`
-
-` #\λ ; => #\λ`
-
-`;;; Strings are fixed-length array of characters.`
-
-`"Hello, world!"`
-
-`"Benjamin \"Bugsy\" Siegel"   ; backslash is an escaping character`
-
-`;; Strings can be added too!`
-
-`(string-append "Hello " "world!") ; => "Hello world!"`
-
-`;; A string can be treated like a list of characters`
-
-`(string-ref "Apple" 0) ; => #\A`
-
-`;; format can be used to format strings:`
-
-`(format "~a can be ~a" "strings" "formatted")`
-
-`;; Printing is pretty easy`
-
-`(printf "I'm Racket. Nice to meet you!\n")`
+     `m =`
+            `1              2              3       `
+            `4              5              6       `
+            `7              8              9 `
 
 ***
 
 
 
-# **Data Structures and Libraries**
+# **Data Types**
 
-**Pairs (immutable)**
+MATLAB does not require any type declaration or dimension statements. Whenever MATLAB encounters a new variable name, it creates the variable and 
+allocates appropriate memory space.
 
-`;; `cons' constructs pairs, `car' and `cdr' extract the first`
+If the variable already exists, then MATLAB replaces the original content with new content and allocates new storage space, where necessary.
 
-`;; and second elements`
+For example,
 
-`(cons 1 2) ; => '(1 . 2)`
+     `Total = 42`
+The above statement creates a 1-by-1 matrix named 'Total' and stores the value 42 in it.
 
-`(car (cons 1 2)) ; => 1`
+**Data Types Available in MATLAB**
+MATLAB provides 15 fundamental data types. Every data type stores data that is in the form of a matrix or array. The size of this matrix or array is a minimum of 0-by-0 and this can grow up to a matrix or array of any size.
 
-`(cdr (cons 1 2)) ; => 2`
+The following table shows the most commonly used data types in MATLAB −
 
+     `Data Type & Description`
 
+     `int8     8-bit signed integer`
+	
+     `uint8     8-bit unsigned integer`
+	
+     `int16     16-bit signed integer`
+	
+     `uint16     16-bit unsigned integer`
+	
+     `int32     32-bit signed integer`
+	
+     `uint32     32-bit unsigned integer`
+	
+     `int64     64-bit signed integer`
+	
+     `uint64     64-bit unsigned integer`
+	
+     `single     single precision numerical data`
+	
+     `double     double precision numerical data`
+	
+     `logical     logical values of 1 or 0, represent true and false respectively`
+	
+     `char     character data (strings are stored as vector of characters)`
+	
+     `cell array     array of indexed cells, each capable of storing an array of a different dimension and data type`
+	
+     `structure     C-like structures, each structure having named fields capable of storing an array of a different dimension and data type`
+	
+     `function handle     pointer to a function`
+	
+     `user classes     objects constructed from a user-defined class`
+	
+     `java classes     objects constructed from a Java class`
 
-**Lists**
+Example
+Create a script file with the following code −
 
-`;; Lists are linked-list data structures, made of `cons' pairs and end`
+     `str = 'Hello World!'`
+     `n = 2345`
+     `d = double(n)`
+     `un = uint32(789.50)`
+     `rn = 5678.92347`
+     `c = int32(rn)`
+When the above code is compiled and executed, it produces the following result −
 
-`;; with a `null' (or '()) to mark the end of the list`
+     `str = Hello World!`
+     `n =  2345`
+     `d =  2345`
+     `un = 790`
+     `rn = 5678.9`
+     `c =  5679`
 
-`(cons 1 (cons 2 (cons 3 null))) ; => '(1 2 3)`
+**Data Type Conversion**
+MATLAB provides various functions for converting, a value from one data type to another. The following table shows the data type conversion functions −
 
-`;; `list' is a convenience variadic constructor for lists`
-
-`(list 1 2 3) ; => '(1 2 3)`
-
-`;; a quote can also be used for a literal list value`
-
-`'(1 2 3) ; => '(1 2 3)`
-
-`;; a quasiquote (represented by the backtick character) with commas `
-
-`;; can be used to evaluate functions`
-
-``(1 ,(+ 1 1) 3) ; => '(1 2 3)`
-
-
-
-**Vectors**
-
-`;; Vectors are fixed-length arrays`
-
-`#(1 2 3) ; => '#(1 2 3)`
-
-`;; Use `vector-append' to add vectors together`
-
-`(vector-append #(1 2 3) #(4 5 6)) ; => #(1 2 3 4 5 6)`
-
-
-**Sets**
-
-`;; Create a set from a list`
-
-`(list->set '(1 2 3 1 2 3 3 2 1 3 2 1)) ; => (set 1 2 3)`
-
-`;; Add a member with `set-add'`
-
-`;; (Functional: returns the extended set rather than mutate the input)`
-
-`(set-add (set 1 2 3) 4) ; => (set 1 2 3 4)`
-
-`;; Remove one with `set-remove'`
-
-`(set-remove (set 1 2 3) 1) ; => (set 2 3)`
-
-`;; Test for existence with `set-member?'`
-
-`(set-member? (set 1 2 3) 1) ; => #t`
-
-`(set-member? (set 1 2 3) 4) ; => #f`
-
-
-**Hashes**
-
-`;; Create an immutable hash table (mutable example below)`
-
-`(define m (hash 'a 1 'b 2 'c 3))`
-
-`;; Retrieve a value`
-
-`(hash-ref m 'a) ; => 1`
-
-`;; Retrieving a non-present value is an exception`
-
-`; (hash-ref m 'd) => no value found`
-
-`;; You can provide a default value for missing keys`
-
-`(hash-ref m 'd 0) ; => 0`
-
-`;; Use `hash-set' to extend an immutable hash table`
-
-`;; (Returns the extended hash instead of mutating it)`
-
-`(define m2 (hash-set m 'd 4))`
-
-`m2 ; => '#hash((b . 2) (a . 1) (d . 4) (c . 3))`
+     `Function	Purpose`
+     `char	Convert to character array (string)`
+     `int2str	Convert integer data to string`
+     `mat2str	Convert matrix to string`
+     `num2str	Convert number to string`
+     `str2double	Convert string to double-precision value`
+     `str2num	Convert string to number`
+     `native2unicode	Convert numeric bytes to Unicode characters`
+     `unicode2native	Convert Unicode characters to numeric bytes`
+     `base2dec	Convert base N number string to decimal number`
+     `bin2dec	Convert binary number string to decimal number`
+     `dec2base	Convert decimal to base N number in string`
+     `dec2bin	Convert decimal to binary number in string`
+     `dec2hex	Convert decimal to hexadecimal number in string`
+     `hex2dec	Convert hexadecimal number string to decimal number`
+     `hex2num	Convert hexadecimal number string to double-precision number`
+     `num2hex	Convert singles and doubles to IEEE hexadecimal strings`
+     `cell2mat	Convert cell array to numeric array`
+     `cell2struct	Convert cell array to structure array`
+     `cellstr	Create cell array of strings from character array`
+     `mat2cell	Convert array to cell array with potentially different sized cells`
+     `num2cell	Convert array to cell array with consistently sized cells`
+     `struct2cell	Convert structure to cell array`
 
 
 ***

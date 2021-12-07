@@ -301,5 +301,5 @@ Add comments to a instructor provided program
 
 ***
 
-# **[References](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/wiki/Reference)**
+# **[References](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/wiki/Matlab_References)**
 ***

@@ -10,25 +10,25 @@ MATLAB is an interpreted environment. In other words, you give a command and MAT
 
 Type a valid expression, And press ENTER. When you click the Execute button, or type Ctrl+E, MATLAB executes it immediately and the result returned is −
 
-    `>> 3^2`
-    `ans =`
-     `9`
+    >> 3^2
+    ans =
+    9
 
-    `>> 7/0`
-    `ans =`
-    `Inf`
+    >> 7/0
+    ans =
+    Inf
 
 Semicolon (;) indicates end of statement. 
 
-    `>> x=3;`
-    `>> y=x+5`
-    `y =`
-     `8`
+    >> x=3;
+    >> y=x+5
+    y =
+     8
 The percent symbol (%) is used for indicating a comment line. 
 
-    `>> x=9 % assign the value 9 to x`
-    `x =`
-     `9`
+    >> x=9 % assign the value 9 to x
+    x =
+     9
 
 
 ## **Naming Variables**
@@ -40,7 +40,7 @@ MATLAB is case-sensitive.
 In MATLAB environment, every variable is an array or matrix.
 You can assign variables in a simple way. For example, it creates a 1-by-1 matrix named x and stores the value 3 in its element. 
 
-     `x = 3	       % defining x and initializing it with a value`
+     x = 3	       % defining x and initializing it with a value
 
 Please note that −
 
@@ -60,18 +60,18 @@ Row vectors are created by enclosing the set of elements in square brackets, usi
 
 For example,
 
-     `r = [7 8 9 10 11]`
+     r = [7 8 9 10 11]
 MATLAB will execute the above statement and return the following result −
 
-     `r =`
+     r =
      
-        `7    8    9   10   11 `
+        7    8    9   10   11 
 
 **Column vectors**
 
 Column vectors are created by enclosing the set of elements in square brackets, using semicolon(;) to delimit the elements.
 
-     `c = [7;  8;  9;  10; 11]`
+     c = [7;  8;  9;  10; 11]
 
 
 **Creating Matrices**
@@ -80,13 +80,13 @@ A matrix is a two-dimensional array of numbers.
 
 In MATLAB, a matrix is created by entering each row as a sequence of space or comma separated elements, and end of a row is demarcated by a semicolon. For example, let us create a 3-by-3 matrix as −
 
-     `m = [1 2 3; 4 5 6; 7 8 9]`
+     m = [1 2 3; 4 5 6; 7 8 9]
 MATLAB will execute the above statement and return the following result −
 
-     `m =`
-            `1              2              3       `
-            `4              5              6       `
-            `7              8              9 `
+     m =
+            1              2              3       
+            4              5              6       
+            7              8              9 
 
 ***
 
@@ -101,7 +101,7 @@ If the variable already exists, then MATLAB replaces the original content with n
 
 For example,
 
-     `Total = 42`
+     Total = 42
 The above statement creates a 1-by-1 matrix named 'Total' and stores the value 42 in it.
 
 **Data Types Available in MATLAB**
@@ -109,86 +109,86 @@ MATLAB provides 15 fundamental data types. Every data type stores data that is i
 
 The following table shows the most commonly used data types in MATLAB −
 
-     `Data Type & Description`
+     Data Type & Description
 
-     `int8     8-bit signed integer`
+     int8     8-bit signed integer
 	
-     `uint8     8-bit unsigned integer`
+     uint8     8-bit unsigned integer
 	
-     `int16     16-bit signed integer`
+     int16     16-bit signed integer
 	
-     `uint16     16-bit unsigned integer`
+     uint16     16-bit unsigned integer
 	
-     `int32     32-bit signed integer`
+     int32     32-bit signed integer
 	
-     `uint32     32-bit unsigned integer`
+     uint32     32-bit unsigned integer
 	
-     `int64     64-bit signed integer`
+     int64     64-bit signed integer
 	
-     `uint64     64-bit unsigned integer`
+     uint64     64-bit unsigned integer
 	
-     `single     single precision numerical data`
+     single     single precision numerical data
 	
-     `double     double precision numerical data`
+     double     double precision numerical data
 	
-     `logical     logical values of 1 or 0, represent true and false respectively`
+     logical     logical values of 1 or 0, represent true and false respectively
 	
-     `char     character data (strings are stored as vector of characters)`
+     char     character data (strings are stored as vector of characters)
+
+     cell array     array of indexed cells, each capable of storing an array of a different dimension and data type
 	
-     `cell array     array of indexed cells, each capable of storing an array of a different dimension and data type`
+     structure     C-like structures, each structure having named fields capable of storing an array of a different dimension and data type
 	
-     `structure     C-like structures, each structure having named fields capable of storing an array of a different dimension and data type`
+     function handle     pointer to a function
 	
-     `function handle     pointer to a function`
+     user classes     objects constructed from a user-defined class
 	
-     `user classes     objects constructed from a user-defined class`
-	
-     `java classes     objects constructed from a Java class`
+     java classes     objects constructed from a Java class
 
 Example
 Create a script file with the following code −
 
-     `str = 'Hello World!'`
-     `n = 2345`
-     `d = double(n)`
-     `un = uint32(789.50)`
-     `rn = 5678.92347`
-     `c = int32(rn)`
+     str = 'Hello World!'
+     n = 2345
+     d = double(n)
+     un = uint32(789.50)
+     rn = 5678.92347
+     c = int32(rn)
 When the above code is compiled and executed, it produces the following result −
 
-     `str = Hello World!`
-     `n =  2345`
-     `d =  2345`
-     `un = 790`
-     `rn = 5678.9`
-     `c =  5679`
+     str = Hello World!
+     n =  2345
+     d =  2345
+     un = 790
+     rn = 5678.9
+     c =  5679
 
 **Data Type Conversion**
 MATLAB provides various functions for converting, a value from one data type to another. The following table shows the data type conversion functions −
 
-     `Function	Purpose`
-     `char	Convert to character array (string)`
-     `int2str	Convert integer data to string`
-     `mat2str	Convert matrix to string`
-     `num2str	Convert number to string`
-     `str2double	Convert string to double-precision value`
-     `str2num	Convert string to number`
-     `native2unicode	Convert numeric bytes to Unicode characters`
-     `unicode2native	Convert Unicode characters to numeric bytes`
-     `base2dec	Convert base N number string to decimal number`
-     `bin2dec	Convert binary number string to decimal number`
-     `dec2base	Convert decimal to base N number in string`
-     `dec2bin	Convert decimal to binary number in string`
-     `dec2hex	Convert decimal to hexadecimal number in string`
-     `hex2dec	Convert hexadecimal number string to decimal number`
-     `hex2num	Convert hexadecimal number string to double-precision number`
-     `num2hex	Convert singles and doubles to IEEE hexadecimal strings`
-     `cell2mat	Convert cell array to numeric array`
-     `cell2struct	Convert cell array to structure array`
-     `cellstr	Create cell array of strings from character array`
-     `mat2cell	Convert array to cell array with potentially different sized cells`
-     `num2cell	Convert array to cell array with consistently sized cells`
-     `struct2cell	Convert structure to cell array`
+     Function	Purpose
+     char	Convert to character array (string)
+     int2str	Convert integer data to string
+     mat2str	Convert matrix to string
+     num2str	Convert number to string
+     str2double	Convert string to double-precision value
+     str2num	Convert string to number
+     native2unicode	Convert numeric bytes to Unicode characters
+     unicode2native	Convert Unicode characters to numeric bytes
+     base2dec	Convert base N number string to decimal number
+     bin2dec	Convert binary number string to decimal number
+     dec2base	Convert decimal to base N number in string
+     dec2bin	Convert decimal to binary number in string
+     dec2hex	Convert decimal to hexadecimal number in string
+     hex2dec	Convert hexadecimal number string to decimal number
+     hex2num	Convert hexadecimal number string to double-precision number
+     num2hex	Convert singles and doubles to IEEE hexadecimal strings
+     cell2mat	Convert cell array to numeric array
+     cell2struct	Convert cell array to structure array
+     cellstr	Create cell array of strings from character array
+     mat2cell	Convert array to cell array with potentially different sized cells
+     num2cell	Convert array to cell array with consistently sized cells
+     struct2cell	Convert structure to cell array
 
 
 ***

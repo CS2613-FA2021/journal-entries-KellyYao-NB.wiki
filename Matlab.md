@@ -268,102 +268,126 @@ When you run the file, it displays −
 ***
 
 # **Supported Paradigms**
-* Functional
-* Imperative
-* Logic 
-* Meta 
-* Modular
-* Object-Oriented
-* Reflective
+* functional programming.
+* imperative programming.
+* procedural programming.
+* object-oriented programming (OOP)
 
 **Functional programming languages**
 
-It focus more on the application of functions (also called procedures) to already-computed values in order to create new values. Mutation is present in Racket but is de-emphasized.
+Functional programming languages are specially designed to handle symbolic computation and list processing applications. Functional programming is based on mathematical functions. Some of the popular functional programming languages include: Lisp, Python, Erlang, Haskell, Clojure, etc.
 
-A Racket program is a sequence of definitions and expressions. When one runs a program, each of the expressions is evaluated in order, and the resulting values are printed in the Interactions window, one to a line. (All Racket values have a printed representation, though, as we will see, in some cases only a limited amount of information is printed.) The Interactions window then repeatedly offers an interactive prompt (>) which lets one enter more expressions and have them evaluated. This read-evaluate-print loop (REPL) is a common and useful feature of interpreters for functional programming languages.
 
-The simplest expressions are just values. Here are some examples of Racket values.
+   **Advantages**
 
-`42`
+   * Bugs-Free Code − Functional programming does not support state, so there are no side-effect results and we can write error-free codes.
 
-`-1267650600228229401496703205376`
+   * Efficient Parallel Programming − Functional programming languages have NO Mutable state, so there are no state-change issues. One can program "Functions" to work parallel as "instructions". Such codes support easy reusability and testability.
 
-`22/7`
+   * Efficiency − Functional programs consist of independent units that can run concurrently. As a result, such programs are more efficient.
 
-`3.14159`
+   * Supports Nested Functions − Functional programming supports Nested Functions.
 
-Racket supports exact representation of unbounded integers and rational numbers. The approximation to pi in the fourth line above is an inexact number, equivalent to a double-precision floating point number. Inexact numbers, besides being produced when an exact rational representation is impossible, are useful when exact computations keep too many digits; there are functions to convert between exact and inexact representations. Many programming language introductions start with a "Hello, world!" program, but an equivalent Racket program is not particularly illustrative. It consists of a single expression made from a single string constant:
+   * Lazy Evaluation − Functional programming supports Lazy Functional Constructs like Lazy Lists, Lazy Maps, etc.
 
-`"Hello, world!"`
+   **Disadvantages**
+   * Functional programming requires a large memory space. As it does not have state, you need to create new objects every time to perform actions.
 
-An expression can also be the application of a pre-defined function (one provided by the Racket language) to a number of argument expressions. We construct such an application with an open parenthesis, followed by the name of the function, followed by the argument expressions separated by spaces, followed by a close parenthesis. Here’s an example, typed after the prompt (>) in the Interactions window, with the result shown:
 
-`> (max 3 -2 4.1 1/3)`
-`4.1`
 
-This syntax is used for all function applications. Racket does not use infix notation for common arithmetic operations. + is a function that takes an arbitrary number of numerical arguments.
+**Imperative programming languages**
+Imperative programming is a paradigm of computer programming where the program describes steps that change the state of the computer. Unlike declarative programming, which describes "what" a program should accomplish, imperative programming explicitly tells the computer "how" to accomplish it. Programs written this way often compile to binary executables that run more efficiently since all CPU instructions are themselves imperative statements.
 
-`> (* (+ 1 2 3) (- 4 5 6) (/ 7 8 9))`
-`-49/12`
 
+
+
+
+**Procedural programming languages**
+A procedural language is a type of computer programming language that specifies a series of well-structured steps and procedures within its programming context to compose a program. It contains a systematic order of statements, functions and commands to complete a computational task or program.
+
+**Advantages**
+
+* Procedural Programming is excellent for general-purpose programming
+* The coded simplicity along with ease of implementation of compilers and interpreters
+* A large variety of books and online course material available on tested algorithms, making it easier to learn along the way
+* The source code is portable, therefore, it can be used to target a different CPU as well
+* The code can be reused in different parts of the program, without the need to copy it
+* Through Procedural Programming technique, the memory requirement also slashes
+* The program flow can be tracked easily
+
+**Disadvantages**
+
+* The program code is harder to write when Procedural Programming is employed
+* The Procedural code is often not reusable, which may pose the need to recreate the code if is needed to use in another application
+* Difficult to relate with real-world objects
+* The importance is given to the operation rather than the data, which might pose issues in some data-sensitive cases
+* The data is exposed to the whole program, making it not so much security friendly
+
+
+**Object-oriented programming (OOP) languages**
+OOP is an approach to programming which recognizes life as we know it as a collection of objects, which work in tandem with each other to solve a particular problem at hand. The primary thing to know about OOP is encapsulation, which is the idea that each object which holds the program is self-sustainable, which means that all the components that make up the object are within the object itself. Now since each module within this paradigm is self-sustainable, objects can be taken from one program and used to resolve another problem at hand with little or no alterations.
+
+**Advantages**
+
+* Due to modularity and encapsulation, OOP offers ease of management
+* OOP mimics the real world, making it easier to understand
+* Since objects are whole within themselves, they are reusable in other programs
+
+**Disadvantages**
+
+* Object-Oriented programs tend to be slower and use up a high amount of memory
+* Over-generalization
+* Programs built using this paradigm may take longer to be created
 
 ***
 
 # **Under the Hood**
-**Function definition**
-A function definition is really the same as a non-function definition, and a function name does not have to be used in a function call. A function is just another kind of value, though the printed form is necessarily less complete than the printed form of a number or string.
 
-Examples:
+Under the hood, Matlab stores all matrices as long vectors. When you ask for specific entries, it converts the (row,column) notation to a vector index and grabs that. That's why it's so easy to change the dimensions of vectors, as we'll see below. It's also the reason that we can extract values from a matrix two ways: using subscripts (row,column) and linear indices.
 
-`> piece`
+For example, say we want to list the elements of the array in sequence:
 
-`#<procedure:piece>`
+     A(1), A(2), A(3), A(4)
+     ans =
 
-`> substring`
-
-`#<procedure:substring>`
-
-A function definition can include multiple expressions for the function’s body. In that case, only the value of the last expression is returned when the function is called. The other expressions are evaluated only for some side-effect, such as printing.
-
-Examples:
-
-`(define (bake flavor)`
-
-  `(printf "preheating oven...\n")`
-
-  `(string-append flavor " pie"))`
- 
-`> (bake "apple")`
-
-`preheating oven...`
-
-`"apple pie"`
+          1
 
 
-Racket programmers prefer to avoid side-effects, so a definition usually has just one expression in its body. It’s important, though, to understand that multiple expressions are allowed in a definition body, because it explains why the following nobake function fails to include its argument in its result:
+     ans =
+
+          2
 
 
-`(define (nobake flavor)`
+     ans =
 
-  `string-append flavor "jello")`
- 
+          5
 
-`> (nobake "green")`
 
-`"jello"`
+     ans =
 
-Within nobake, there are no parentheses around string-append flavor "jello", so they are three separate expressions instead of one function-call expression. The expressions string-append and flavor are evaluated, but the results are never used. Instead, the result of the function is just the result of the final expression, "jello".
+         18
 
+See the pattern? Matlab stores entries in what's called "column major" order. That is, when numbering indices, it goes down the first column, then the second column, then the third, etc., continuing to count. This is why we need to know the size of a matrix before we can convert subscripts to indices.
+
+What's important about all of this is that we can treat any matrix in Matlab as a vector (one index) or an array (multiple indices), depending on which is more convenient. We'll see plenty of examples as we go along.
+
+Final Note: Also, for completeness, we can go in reverse
+
+     [ind_row,ind_col]=ind2sub(size(A),6)
+     ind_row =
+
+          2
+
+
+     ind_col =
+
+          3
+
+(The brackets and vector on the left of the equals sign we'll explain later. Briefly, this is what we have to do when we ask Matlab to perform an operation and need to get more than one answer back.)
 
 
 ***
 
-# **Lesson and Learnt**
-
-Add comments to a instructor provided program
-![program with comments](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/blob/main/A%20program%20example.png)
-
-***
 
 # **[References](https://github.com/CS2613-FA2021/journal-entries-KellyYao-NB/wiki/Matlab_References)**
 ***
